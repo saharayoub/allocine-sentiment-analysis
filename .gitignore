@@ -1,0 +1,24 @@
+# Données : trop lourdes pour GitHub (train.csv > 100 Mo). À télécharger sur Kaggle (voir README).
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Notes personnelles de soutenance
+presentation_orale_complete.md
+
+# Configuration locale
+launch.json
+.claude/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
